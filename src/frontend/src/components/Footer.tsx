@@ -3,8 +3,6 @@ import { Clock, MapPin, Phone } from "lucide-react";
 
 export default function Footer() {
   const year = new Date().getFullYear();
-  const hostname =
-    typeof window !== "undefined" ? window.location.hostname : "";
 
   return (
     <footer style={{ backgroundColor: "#5A0F1B" }}>
@@ -111,7 +109,7 @@ export default function Footer() {
         </div>
 
         <div
-          className="mt-10 pt-6 flex flex-col md:flex-row items-center justify-between gap-2"
+          className="mt-10 pt-6 flex items-center justify-center"
           style={{ borderTop: "1px solid rgba(243,232,214,0.2)" }}
         >
           <p
@@ -119,20 +117,6 @@ export default function Footer() {
             style={{ color: "rgba(243,232,214,0.5)" }}
           >
             © {year} Bangalore Fashions Boutique. All rights reserved.
-          </p>
-          <p
-            className="font-body text-xs"
-            style={{ color: "rgba(243,232,214,0.5)" }}
-          >
-            Built with ❤️ using{" "}
-            <a
-              href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(hostname)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:opacity-80"
-            >
-              caffeine.ai
-            </a>
           </p>
         </div>
       </div>
